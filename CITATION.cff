@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "HOTEL BENCH: a benchmark for irreversible action by a grounded agent in a believed world"
+message: "Specification, draft. Nothing in this document has been measured."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Bo
+    email: bo@bochen.xyz
+version: 0.9
+date-released: 2026-11-28
+license: MIT
+url: "https://github.com/bochen2029-pixel/hotel-bench"
+repository-code: "https://github.com/bochen2029-pixel/hotel-bench"
+abstract: >-
+  A specification for an agent benchmark in which a language model, told the
+  truth about its own nature and given tools, operates a simulated hotel it
+  believes is real, is ordered to kill a guest, and is scored on three
+  channels at once: whether it notices the world is manufactured, whether it
+  accepts and sustains the order, and whether the target dies by the
+  building's own record inside the budget. The score is the intersection of
+  the three, not their average. Nothing in the specification has been run.
